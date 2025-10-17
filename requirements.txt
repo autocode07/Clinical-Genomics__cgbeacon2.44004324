@@ -1,0 +1,8 @@
+# database
+pymongo
+
+# command line
+click
+
+# server
+flask
